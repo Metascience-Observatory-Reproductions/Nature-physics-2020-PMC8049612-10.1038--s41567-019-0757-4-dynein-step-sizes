@@ -1,0 +1,2 @@
+note: paired (x, y) matching for raster scatters runs with --gpu (or add it on the CPU with --matchers ordered,sorted,trend,paired)
+screen of data1 and data5 stopped by hand (not screened); data2 and data6 hit the 600 s limit
