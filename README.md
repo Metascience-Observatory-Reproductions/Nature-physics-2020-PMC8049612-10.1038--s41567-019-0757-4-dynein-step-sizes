@@ -13,6 +13,10 @@
 Yasin Ezber, Vladislav Belyy, Sinan Can, Ahmet Yildiz. "Dynein Harnesses Active Fluctuations of Microtubules for Faster Movement". *Nature Physics* 16, 312-316 (2020).
 DOI: [10.1038/s41567-019-0757-4](https://doi.org/10.1038/s41567-019-0757-4) · Europe PMC: [PMC8049612](https://europepmc.org/article/PMC/PMC8049612) (author manuscript NIHMS1543378).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The values are in the supplementary source-data workbook `NIHMS1543378-supplement-source_data7.xlsx`, sheet `S. Fig 4b` (cells B2:N493, plus typed `mean` and `s.e.` rows). The header row holds 13 forces in pN (12.5, 8.4, 5.6, 4.9, 4.2, 3.5, 2.8, 2.1, 1.4, 0.7, -0.7, -1.05, -1.4); each column holds 291-492 values between about -40 and +40. The sheet is labelled "S. Fig 4b" in the source data; the article's Extended Data Fig. 4b legend reads:
@@ -231,7 +235,3 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgments). "This work was funded by grants from the NIH (GM094522), and NSF (MCB-1055017, MCB-1617028) to A.Y. and an NSF Graduate Research Fellowship (DGE 11064000) to V.B."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
